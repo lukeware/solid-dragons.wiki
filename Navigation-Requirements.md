@@ -24,5 +24,6 @@ A list of expected basic navigation capabilities of this website.
 
 
 ## Resources: 
-_Please refer to this navigation documentation for support with Bootstrap 4 Navbars_
+_Please refer to this navigation documentation for support with Bootstrap 4_
 - [NavBar](https://getbootstrap.com/docs/4.0/components/navbar/)
+- [Header & Footer](https://getbootstrap.com/docs/4.0/components/card/#header-and-footer)
