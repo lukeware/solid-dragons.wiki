@@ -15,5 +15,5 @@ A list of expected basic navigation capabilities of this website.
  - Navigation to addition pages (i.e. about, blogs, contact us) will all be on the upper right of the page.
    - Dropdowns used where applicable.
 
-###Footer: 
+### Footer: 
  - Contact information, Social Media Link, etc. will be available in the footer if used. 
