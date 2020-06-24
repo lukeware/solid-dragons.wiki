@@ -20,3 +20,9 @@ A list of expected basic navigation capabilities of this website.
 
 ### Footer: 
 - Contact information, Social Media Link, etc. will be available in the footer if used. 
+
+
+
+## Resources: 
+_Please refer to this navigation documentation for support with Bootstrap 4 Navbars_
+- [NavBar](https://getbootstrap.com/docs/4.0/components/navbar/)
