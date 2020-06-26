@@ -1,10 +1,12 @@
+
+**Document Owner: Micky Woo**
 # Requirement Set Name: 
 
 Image Galleries 
 
 # Description:
 
-his document outlines the hiking website’s requirements for Image Galleries
+ document outlines the hiking website’s requirements and PRD for Image Galleries
 
 
 # Requirements:
@@ -18,6 +20,15 @@ his document outlines the hiking website’s requirements for Image Galleries
 > 3 images must be in PNG/JPEG for best results on website viewing 
 
 > 4 Apply animation on Hover and load. 
+
+# WireFrame: 
+
+[Wireframe-img](https://gyazo.com/7e5e56aed2038b1d15e192dc60f4e04a)
+
+
+# Not doing:
+Image upload due to sensitivity check, Image will either be pulled from API or Base Given
+
 
 
 
