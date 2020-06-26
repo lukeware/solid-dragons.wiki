@@ -25,9 +25,18 @@ Image Galleries
 
 [Wireframe-img](https://gyazo.com/7e5e56aed2038b1d15e192dc60f4e04a)
 
+# Questions:
+>* Will this feature more than 1 API? : It was intentional to just have 1 API to encompass everything, but will use 2 if necessary
+>* Can images be enlarged: Prob no due to size conservation.
+
+
+
+
+
+
 
 # Not doing:
-Image upload due to sensitivity check, Image will either be pulled from API or Base Given
+Image upload due to sensitivity check, Images will either be pulled from API or Base Given
 
 
 
