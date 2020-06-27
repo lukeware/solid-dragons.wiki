@@ -10,12 +10,18 @@ This document outlines the hiking website’s requirements for integrating with 
 1. The website will integrate with an external data source for information on different hiking trails
 2. The external data should provide the following attributes for each hike:
 > 1. Name of trail
-> 2. Trail length
-> 3. Trail difficulty
-> 4. Dogs allowed?
-> 5. Elevation change
-> 6. Location
-> 7. Parking availability
+> 2. Trail description
+> 3. Trail length
+> 4. Trail location
+> > 1. Description (like Boulder, Colorado)
+> > 2. Latitude
+> > 3. Longitude
+> 5. URLs of trail images
+> 6. Elevation increase
+> 7. Elevation decrease
+> 8. Condition status (like All Clear)
+> 9. Condition Details (like Mostly Dry)
+> 10. Condition Date
 > 8. Route type (such as “out and back”, “loop”, and “point to point”)
 > 9. Status (such as open or closed)
 
@@ -37,9 +43,15 @@ This document outlines the hiking website’s requirements for integrating with 
 > 3. General weather description, such as sunny, cloudy, foggy
 
 ### Web Analytics Data
-1. The website will integrate with an external service for tracking website user data, including:
-> 1. Pages visited by each visitor
-> 1. Duration spent on each page by each visitor (or should I say that integration with Google Analytics, Tag Manager, and Optimize are required?)
-> 1. The website will disclose the tracking of user data for web analytics to users
-> 1. The website will give users a way to opt out of web analytics data tracking
-> 1. The website will be compliant with GDPR rules for tracking user data, including:
+1. The website will integrate with an external service for tracking website user data, Google Analytics (GA).
+2. To protect user rights and make the website compliant with EU’s General Data Protection Regulation (GDPR):
+
+> 1.	The website will provide a privacy policy detailing user rights and data protection processes.
+> 2.	The website will disclose the tracking of user data for web analytics to users
+> 3.	The website will give users a way to opt out of web analytics data tracking.
+> 4.	The website will block the GA tag for non-consenting users.
+> 5.	Data sharing with Google products and services will be disabled.
+> 6.	Remarketing and Advertising Reporting Features will be turned off.
+> 7.	Session timeout will be set to 15 minutes.
+> 8.	Analytics tracking will use a Client ID rather than a User ID (for tracking the same user across multiple devices).
+
