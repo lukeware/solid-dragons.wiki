@@ -28,7 +28,7 @@ This document outlines the hiking website’s requirements for integrating with 
 
 ### Map Data
 
-1. The website will integrate with an external data source to show each hiking trail location on a map
+1. The website will integrate with an external data source to show each hiking trail location on a map based on the latitude and longitude coordinates of the hike.
 
 ### Weather Data
 1. The website will integrate with an external data source to provide the current weather and 7 day forecast for the each hiking trail’s regions.
