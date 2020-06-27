@@ -8,7 +8,7 @@ Requirements
 
 1.	The contrast ratio must be 4.5:1 or greater.
 2.	Forms
-2.1.	All form fields must have descriptive labels.
+2.1.    All form fields must have descriptive labels.
 2.2.	Input fields will not be used in forms and other prompt boxes.
 3.	Error Messages
 3.1.	Error messages shall be highlighted using text messages and symbols.  
