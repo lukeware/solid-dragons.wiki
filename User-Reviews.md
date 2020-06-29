@@ -12,7 +12,7 @@ An outline of the rating/review functions of the website that enable user genera
 3. Users can edit their review / score after submitting, or delete it altogether.
 
 ### Wireframes:
-![User Reviews wireframe](https://ibb.co/Twbr0qM)
+![User Reviews wireframe](https://i.ibb.co/wdwYQrh/user-reviews.jpg)
 
 ## Not Doing:
 * Fully featured user profiles requiring registration and inputting of user's personal details.
