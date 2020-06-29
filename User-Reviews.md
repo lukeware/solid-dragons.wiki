@@ -7,13 +7,13 @@ An outline of the rating/review functions of the website that enable user genera
 ***
 
 ### Overall:
-1. User reviews will be integrated into each "trail data" page, or component of page.
-2. Reviews will allow a score that will weigh into an average user rating, and optional text content as the review.
-3. Users can edit their review / score after submitting.
+1. User reviews will be a section of the hiking detail page that can be opened and scrolled as a list.
+2. Reviews will allow a score that will weigh into an average user rating, a user name, and optional text content as the review.
+3. Users can edit their review / score after submitting, or delete it altogether.
 
 ### Wireframes:
-https://tinyurl.com/yc9bcber
+![User Reviews wireframe](https://ibb.co/Twbr0qM)
 
-### Stretch Goals:
-1. Users can sign up for user profiles that shows a basic bio and a list of past ratings on different trails.
-2. If not the above, then the user can simply type in a name that is attached to each review / rating they make.
+## Not Doing:
+* Fully featured user profiles requiring registration and inputting of user's personal details.
+
