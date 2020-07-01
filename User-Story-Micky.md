@@ -4,7 +4,8 @@
 * As a **User** I want to **see Icons** so that: I can **use them as identifiers** if there is **parking, pass requirement, gear requirements.**
 * As a **User** I want to **top favorites** so that: **I'm not searching so much**
 
-# Estimated Size: To be done for week 3 assignment 
+# Estimated Size:
+ To be done for week 3 assignment 
 
 # Acceptance Criteria:
 * on hover 50% zoom in 
