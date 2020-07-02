@@ -1,0 +1,8 @@
+Story: As a user, I want to save content, my favorite trails, so that I can find it more easily in the future.
+
+Estimated Size: To be done for week 3 assignment
+
+Acceptance Criteria:
+
+Save feature
+"Favorite" trail list
