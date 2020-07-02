@@ -4,5 +4,5 @@ Estimated Size: To be done for week 3 assignment "Estimating Size", skip for wee
 
 Acceptance Criteria:
 
-Numeric rating from low to high of the trail difficulty
-Visual aid icon to highlight difficulty
+* Numeric rating from low to high of the trail difficulty
+* Visual aid icon to highlight difficulty
