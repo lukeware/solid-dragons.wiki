@@ -1,6 +1,6 @@
 Story: As a user, I want a forum , so that I can see what other people say about current trail conditions.
 
-Estimated Size: To be done for week 3 assignment "Estimating Size", skip for week 2.
+Estimated Size: To be done for week 3 assignment
 
 Acceptance Criteria:
 
