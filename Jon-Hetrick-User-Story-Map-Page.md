@@ -1,6 +1,7 @@
 Story: As a user, I want to see a map based on my location, so that I can find trails that in my area, but also be able to explore if I want too.
 
 Estimated Size: To be done for week 3 assignment
+1. Large (CAP)
 
 Acceptance Criteria:
 
