@@ -1,6 +1,7 @@
 Story: As a user, I want a forum , so that I can see what other people say about current trail conditions.
 
 Estimated Size: To be done for week 3 assignment
+1. Large (CAP)
 
 Acceptance Criteria:
 
