@@ -2,6 +2,8 @@ Story: As a user, I want to be able to get to my profile from the home page, so 
 
 Estimated Size: To be done for week 3 assignment
 
+1. Large (JHU)
+
 Acceptance Criteria:
 
 - Profile link should be in the top right of every page.
