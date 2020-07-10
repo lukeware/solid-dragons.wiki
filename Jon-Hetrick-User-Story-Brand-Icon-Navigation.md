@@ -2,7 +2,7 @@ Story: As a user, I want the brand img/icon to navigate me home so that when I g
 
 Estimated Size: To be done for week 3 assignment
 
-1. Small (JHU) 2. small (MC)
+1. Small (JHU) 2. Small (MC)
 
 Acceptance Criteria:
 
