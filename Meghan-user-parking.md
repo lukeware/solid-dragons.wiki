@@ -1,6 +1,7 @@
 Story: As a user, I want to know whether parking is available, so that I know whether I can park once I get there.
 
-Estimated Size: To be done for week 3 assignment
+Estimated Size: 
+1. Large (MC)
 
 Acceptance Criteria:
 
