@@ -1,7 +1,8 @@
 **Story:** As a tourist, I want to see points of interest near the trail, so that I can visit more places in a limited time.
 
-**Estimated Size:** To be done for week 3 assignment
+**Estimated Size:** Large
 
+Individual Estimates
 1. Large (JHU) 2. Large (MC)
 
 **Acceptance Criteria:**
