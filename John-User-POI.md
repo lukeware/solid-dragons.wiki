@@ -2,6 +2,8 @@
 
 **Estimated Size:** To be done for week 3 assignment
 
+1. Large (JH)
+
 **Acceptance Criteria:**
 
 * A section on the trail data page, showing "nearby POI" if available (based on a predetermined radius eg. 1km)
