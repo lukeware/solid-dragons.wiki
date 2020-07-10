@@ -2,6 +2,8 @@
 
 **Estimated Size:** To be done for week 3 assignment
 
+1. Medium (JH)
+
 **Acceptance Criteria:**
 
 * Ability to filter based on location query or zip code
