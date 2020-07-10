@@ -1,6 +1,8 @@
 **Story:** As a business owner, I want to see which pages are getting the most views, so that I can determine where to put new content that I want to reach the widest audience.
 
-**Estimated Size**: 
+**Estimated Size**: Small
+
+Individual Estimates
 1. Small (CAP) 2. Small (MC)
 
 **Acceptance Criteria**
