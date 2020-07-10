@@ -2,7 +2,7 @@ Story: As a user, I want to be able to navigate everything from my phone, so tha
 
 Estimated Size: To be done for week 3 assignment
 
-1. Medium (John)
+1. Medium (John) 2. Medium (MC)
 
 Acceptance Criteria:
 
