@@ -1,6 +1,8 @@
 Story: As a user, I want to be able to look up the difficulty of a trail , so that I can plan a hike according to my capabilities.
 
-Estimated Size: To be done for week 3 assignment
+Estimated Size: Medium
+
+Individual Estimates
 1. Small (CAP) 2. Medium (MC)
 
 Acceptance Criteria:
