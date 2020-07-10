@@ -2,8 +2,10 @@
 * As a **User** I want to **see Icons** so that: I can **use them as identifiers** if there is **parking, pass requirement, gear requirements.**
 
 
-# Estimated Size:
- To be done for week 3 assignment 
+# Estimated Size: Medium
+
+
+Individual Estimates
 1. Small (CAP) 2. Medium (MC)
 
 # Acceptance Criteria:
