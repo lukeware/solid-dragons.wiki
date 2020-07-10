@@ -7,3 +7,4 @@ Acceptance Criteria:
 
 Save feature
 "Favorite" trail list
+Separate page or filter system so user can find trail
