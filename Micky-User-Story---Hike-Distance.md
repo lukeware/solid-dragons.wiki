@@ -4,7 +4,7 @@
 
 # Estimated Size:
  To be done for week 3 assignment 
-1. Small (CAP)
+1. Small (CAP) 2. Small (MC)
 
 # Acceptance Criteria:
 
