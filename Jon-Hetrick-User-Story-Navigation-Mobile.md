@@ -2,6 +2,8 @@ Story: As a user, I want to be able to navigate everything from my phone, so tha
 
 Estimated Size: To be done for week 3 assignment
 
+1. Medium (John)
+
 Acceptance Criteria:
 
 - User has full navigational power on a mobile browser as they would on the website.
