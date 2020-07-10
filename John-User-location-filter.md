@@ -2,7 +2,7 @@
 
 **Estimated Size:** To be done for week 3 assignment
 
-1. Medium (JH)
+1. Medium (JHU)
 
 **Acceptance Criteria:**
 
