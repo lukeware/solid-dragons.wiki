@@ -1,6 +1,7 @@
 Story: As a hiker, I want to be able to search locations by user rating so I know what trails other people enjoy
 
 Estimated Size:
+1. Medium (MC)
 
 Acceptance Criteria:
 
