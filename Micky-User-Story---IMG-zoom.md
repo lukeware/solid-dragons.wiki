@@ -1,7 +1,9 @@
 # Story: 
 * As a **User** I want to **Zoom in on Images** so that: I can have a better **view from any screen size.** 
 
-# Estimated Size:
+# Estimated Size: Small
+
+Individual Estimates
  1. Small (Cap) 2. Small (MC)
 
 # Acceptance Criteria:
