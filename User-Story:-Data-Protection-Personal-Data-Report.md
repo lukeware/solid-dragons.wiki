@@ -1,7 +1,10 @@
 **Story:** As a visitor to the hiking website, I want to receive a report of all my personal data tracked by the website, so that I can decide if I’m comfortable sharing that information.
 
-**Estimated Size:** 
+**Estimated Size:** Medium
+
+Individual Estimates
 1. Small (CAP)
+
 
 **Acceptance Criteria:**
 1. If I gave permission for web analytics, my personal data report (based on my client id) includes all my hiking website interactions tracked by Google Analytics.
