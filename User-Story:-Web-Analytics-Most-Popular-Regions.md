@@ -1,7 +1,7 @@
 **Story:** As a business owner, I want to see the most popular region for hiking searches, so that I know where my users want to hike and can invest in improving hiking data for those regions.
 
 **Estimated Size:** 
-1. Medium (CAP)
+1. Medium (CAP) 2. Large (MC)
 
 **Acceptance Criteria:**
 1.	I see a list of the top 3 regions searched for the last week, last month, last year, and of all time.
