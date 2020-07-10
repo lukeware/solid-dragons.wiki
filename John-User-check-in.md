@@ -1,6 +1,8 @@
 **Story:** As a tourist, I want to "Check In" at each trail, so that I can keep a record and show others what trails I visited.
 
-**Estimated Size:** To be done for week 3 assignment
+**Estimated Size:** Medium
+
+Individual Estimates
 1. Medium (CAP) 2. Medium (MC)
 
 **Acceptance Criteria:**
