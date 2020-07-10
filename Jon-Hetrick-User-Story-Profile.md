@@ -1,7 +1,8 @@
 Story: As a user, I want to be able to get to my profile from the home page, so that I can view and interact with my profile.
 
-Estimated Size: To be done for week 3 assignment
+Estimated Size: Large
 
+Individual Estimates
 1. Large (JHU) 2. Large (MC)
 
 Acceptance Criteria:
