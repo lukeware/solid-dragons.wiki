@@ -2,8 +2,9 @@
 * As a **User** I want to ** See Hike Distance (miles)**  so that: I can have a rough **idea of how long my trip is** expected me to take.
 
 
-# Estimated Size:
- To be done for week 3 assignment 
+# Estimated Size: Small
+
+Individual Estimates
 1. Small (CAP) 2. Small (MC)
 
 # Acceptance Criteria:
