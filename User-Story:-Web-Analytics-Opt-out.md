@@ -1,6 +1,8 @@
 **Story:** As a visitor to the hiking website, I want to decline any web analytics cookies when searching for hikes, so that I know my personal data isn’t being tracked and shared with a 3rd party for analysis.
 
-**Estimated Size:** 
+**Estimated Size:** Large
+
+Individual Estimates
 1. Medium (CAP) 2. Large (MC)
 
 **Acceptance Criteria:**
