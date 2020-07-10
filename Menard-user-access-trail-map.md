@@ -4,4 +4,5 @@ Estimated Size:
 
 Acceptance Criteria:
 
-Link to a PDF or print-friendly version of webpage
+Link to a PDF or print-friendly version of webpage-- to a different page.
+Potentially link to an API
