@@ -1,7 +1,7 @@
 **Story:** As a business owner, I want to see which pages are getting the most views, so that I can determine where to put new content that I want to reach the widest audience.
 
 **Estimated Size**: 
-1. Small (CAP)
+1. Small (CAP) 2. Small (MC)
 
 **Acceptance Criteria**
 1.	I see the top 3 most popular pages for the last week, last month, and of all time.
