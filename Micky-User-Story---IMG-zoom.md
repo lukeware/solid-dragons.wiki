@@ -4,7 +4,7 @@
 # Estimated Size: Small
 
 Individual Estimates
- 1. Small (Cap) 2. Small (MC)
+ 1. Small (Cap) 2. Small (MC) 3. Small (JM)
 
 # Acceptance Criteria:
 * on hover 50% zoom in 
