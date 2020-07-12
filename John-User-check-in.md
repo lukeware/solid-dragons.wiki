@@ -3,7 +3,7 @@
 **Estimated Size:** Medium
 
 Individual Estimates
-1. Medium (CAP) 2. Medium (MC)
+1. Medium (CAP) 2. Medium (MC) 3. Med. (JM)
 
 **Acceptance Criteria:**
 
