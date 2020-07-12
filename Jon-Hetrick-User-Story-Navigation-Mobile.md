@@ -3,7 +3,8 @@ Story: As a user, I want to be able to navigate everything from my phone, so tha
 Estimated Size: Medium
 
 Individual Estimates
-1. Medium (John) 2. Medium (MC)
+1. Medium (John) 2. Medium (MC) 3. Medium (JM)
+
 
 Acceptance Criteria:
 
