@@ -5,6 +5,7 @@ Estimated Size: Medium
 Individual Estimates
 1. Large (MC)
 2. Small (CAP)
+3. Small (JM)
 
 Acceptance Criteria:
 
