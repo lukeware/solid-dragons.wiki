@@ -2,6 +2,7 @@ Story: As a user, I want to be able to look at current weather conditions, so th
 
 Estimated Size: To be done for week 3 assignment 
 1. Large (MC)
+2. Large (JM)
 
 Acceptance Criteria:
 
