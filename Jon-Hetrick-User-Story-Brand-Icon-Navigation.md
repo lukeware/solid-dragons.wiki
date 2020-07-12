@@ -3,7 +3,8 @@ Story: As a user, I want the brand img/icon to navigate me home so that when I g
 Estimated Size: Small
 
 Individual Estimates
-1. Small (JHU) 2. Small (MC)
+1. Small (JHU) 2. Small (MC) 3. Small (JM)
+
 
 Acceptance Criteria:
 
