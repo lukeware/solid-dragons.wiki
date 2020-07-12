@@ -3,7 +3,8 @@
 **Estimated Size:** Large
 
 Individual Estimates
-1. Large (JHU) 2. Large (MC)
+1. Large (JHU) 2. Large (MC) 3. Large (JM)
+
 
 **Acceptance Criteria:**
 
