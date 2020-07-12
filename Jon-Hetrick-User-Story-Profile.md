@@ -3,7 +3,8 @@ Story: As a user, I want to be able to get to my profile from the home page, so 
 Estimated Size: Large
 
 Individual Estimates
-1. Large (JHU) 2. Large (MC)
+1. Large (JHU) 2. Large (MC) 3. Large (JM)
+
 
 Acceptance Criteria:
 
