@@ -1,6 +1,6 @@
 Story: As a user, I want to access the trail map so I can study it to prepare for the hike (plan route--know the terrain)
 
-Estimated Size: Large
+Estimated Size: Large (JM)
 
 Individual Estimates
 
