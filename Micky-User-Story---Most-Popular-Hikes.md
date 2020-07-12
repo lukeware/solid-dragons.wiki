@@ -4,7 +4,7 @@
 # Estimated Size: Large
 
 Individual Estimates
-LG(MC) - LG (MW)
+LG(MC) - LG (MW) Large (JM)
 
 # Acceptance Criteria:
 * Top 3 favorites or most likes hikes based on users in front page?
