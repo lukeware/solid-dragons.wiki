@@ -3,7 +3,7 @@ Story: As a hiker, I want to be able to search locations by user rating so I kno
 Estimated Size: Medium
 
 Individual Estimates
-1. Medium (MC) 2. Medium (JM)
+1. Medium (MC) 2. Medium (JM) 3. Medium (JLH)
 
 Acceptance Criteria:
 
