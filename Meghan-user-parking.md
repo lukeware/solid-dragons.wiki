@@ -6,6 +6,7 @@ Individual Estimates
 1. Large (MC)
 2. Small (CAP)
 3. Small (JM)
+4. Small (JLH)
 
 Acceptance Criteria:
 
