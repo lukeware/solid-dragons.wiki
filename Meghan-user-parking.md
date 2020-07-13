@@ -1,4 +1,4 @@
-Story: As a user, I want to know whether parking is available, so that I know whether I can park once I get there.
+Story: As a user, I want to know whether parking is available so that I know whether I can park once I get there.
 
 Estimated Size: Medium
 
