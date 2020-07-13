@@ -3,7 +3,7 @@
 **Estimated Size:** Large
 
 Individual Estimates
-1. Medium (CAP) 2. Large (MC)
+1. Medium (CAP) 2. Large (MC) 3. Large (JLH)
 
 **Acceptance Criteria:**
 1.	When I visit the website, I am told about all the cookies the website uses.
