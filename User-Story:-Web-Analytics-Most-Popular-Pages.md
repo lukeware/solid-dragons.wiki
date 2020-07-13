@@ -3,7 +3,7 @@
 **Estimated Size**: Small
 
 Individual Estimates
-1. Small (CAP) 2. Small (MC)
+1. Small (CAP) 2. Small (MC) 3. Small (JLH)
 
 **Acceptance Criteria**
 1.	I see the top 3 most popular pages for the last week, last month, and of all time.
