@@ -3,7 +3,7 @@ Story: As a user, I want to see a map based on my location, so that I can find t
 Estimated Size: Large
 
 Individual Estimates
-1. Large (CAP) 2. Large (JM)
+1. Large (CAP) 2. Large (JM) 3. Large (MW)
 
 
 Acceptance Criteria:
