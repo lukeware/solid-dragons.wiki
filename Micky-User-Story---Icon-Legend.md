@@ -6,7 +6,7 @@
 
 
 Individual Estimates
-1. Small (CAP) 2. Medium (MC) 3. Medium (JM) 4. Medium (JLH)
+1. Small (CAP) 2. Medium (MC) 3. Medium (JM) 4. Medium (JLH) 5. Medium (MW)
 
 # Acceptance Criteria:
 
