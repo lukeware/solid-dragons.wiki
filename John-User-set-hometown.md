@@ -3,7 +3,7 @@
 **Estimated Size:** Small
 
 Individual Estimates
-1. Small (CAP) 2. Small (MC) 3. Small (JM) 4. Small (JHU)
+1. Small (CAP) 2. Small (MC) 3. Small (JM) 4. Small (JHU) 5. sm-Med (MW)
 
 
 **Acceptance Criteria:**
