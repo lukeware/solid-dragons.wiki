@@ -4,7 +4,7 @@
 
 Individual Estimates
 
-1. Medium (JHU) 2. Medium (MC) 3. Medium (JM) 4. Medium (JLH)
+1. Medium (JHU) 2. Medium (MC) 3. Medium (JM) 4. Medium (JLH) 5. Medium(mw)
 
 **Acceptance Criteria:**
 
