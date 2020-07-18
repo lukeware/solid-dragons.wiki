@@ -1,4 +1,4 @@
-**Story:** As a tourist, I want to "Check In" at each trail, so that I can keep a record and show others what trails I visited.
+**Story:** As a tourist, I want to "Check In" at each trail, so that I can make a note of which trails I visited and see how many Check ins there are.
 
 **Estimated Size:** Medium
 
@@ -7,5 +7,5 @@ Individual Estimates
 
 **Acceptance Criteria:**
 
-* A "Check In" button on trail detail pages, to indicate that a user visited that trail
-* A "Check Ins" section on user profile page, with a list of each trail that the user visited
+* A "Check In" button toggle on trail detail pages, that can toggle "check in" or "un-check in", and shows the number Checked In.
+* A "Check Ins" section on user profile page, with a list of each trail that the user visited and the number of trails in the list.
